@@ -1,0 +1,4 @@
+flask
+pydantic
+langchain
+langchain-google-genai
